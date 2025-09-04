@@ -41,7 +41,6 @@ It includes:
 - Ratings  
 - User purchase history  
 
-*(You can replace this section with your actual dataset details if different)*
 
 ---
 
@@ -126,8 +125,11 @@ If a user views **"Wireless Earbuds"**, the system might recommend:
 ---
 
 ## 👨‍💻 Contributors
-- **Dhananjay Gharat**  
-*(Add your team members if any)*
+- **Dhananjay Gharat**
+- **Sonali Magar**
+- **Aditya Ingole**  
+- **Bhavika Avhad**    
+
 
 ---
 
